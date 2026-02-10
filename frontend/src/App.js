@@ -344,14 +344,21 @@ function HomePage() {
               <div key={index} className="product-card" data-testid={`product-card-${index}`}>
                 <div className="product-image" style={{ backgroundImage: `url(${product.image})` }}></div>
                 <div className="product-content">
+                  <span className="product-category">{product.category}</span>
                   <h3 className="product-name">{product.name}</h3>
                   <p className="product-tagline">{product.tagline}</p>
-                  <Button variant="outline" className="product-cta" data-testid={`product-cta-${index}`}>
+                  <p className="product-description">{product.description}</p>
+                  <Button onClick={() => navigate('/products')} variant="outline" className="product-cta" data-testid={`product-cta-${index}`}>
                     Know More <ExternalLink className="ml-2 w-4 h-4" />
                   </Button>
                 </div>
               </div>
             ))}
+          </div>
+          <div className="products-view-all">
+            <Button onClick={() => navigate('/products')} size="lg" className="cta-primary" data-testid="products-view-all">
+              Explore All Products <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
           </div>
         </div>
       </section>
