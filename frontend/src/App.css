@@ -731,23 +731,24 @@ section {
 }
 
 .partner-badge {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(0, 180, 216, 0.2);
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 119, 182, 0.2);
   padding: 1rem 2rem;
   border-radius: 8px;
-  color: #B4B4B4;
+  color: #666;
   font-weight: 500;
   transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .partner-badge:hover {
-  background: rgba(0, 180, 216, 0.05);
-  border-color: rgba(0, 180, 216, 0.4);
+  background: rgba(0, 119, 182, 0.05);
+  border-color: rgba(0, 119, 182, 0.4);
+  color: #0077B6;
 }
 
 /* Careers Section */
 .careers-section {
-  background: #0D0D0D;
+  background: #FFFFFF;
 }
 
 .careers-perks {
