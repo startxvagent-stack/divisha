@@ -379,15 +379,16 @@ section {
 }
 
 .product-card {
-  background: #111827;
+  background: #F8FAFC;
   border-radius: 16px;
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0, 119, 182, 0.1);
 }
 
 .product-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 12px 40px rgba(0, 180, 216, 0.2);
+  box-shadow: 0 12px 40px rgba(0, 119, 182, 0.15);
 }
 
 .product-image {
