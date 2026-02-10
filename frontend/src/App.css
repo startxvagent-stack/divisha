@@ -110,7 +110,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .cta-primary {
-  background: linear-gradient(135deg, #00B4D8, #0077B6) !important;
+  background: linear-gradient(135deg, #FF6B35, #FF8C42) !important;
   color: #fff !important;
   border: none !important;
   font-weight: 600 !important;
@@ -119,26 +119,26 @@ h1, h2, h3, h4, h5, h6 {
 
 .cta-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0, 180, 216, 0.4);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.4);
 }
 
 .cta-secondary {
   background: transparent !important;
-  border: 1.5px solid #00B4D8 !important;
-  color: #00B4D8 !important;
+  border: 1.5px solid #0077B6 !important;
+  color: #0077B6 !important;
   font-weight: 600 !important;
   transition: background 0.3s ease, color 0.3s ease !important;
 }
 
 .cta-secondary:hover {
-  background: rgba(0, 180, 216, 0.1) !important;
+  background: rgba(0, 119, 182, 0.1) !important;
 }
 
 .mobile-menu-toggle {
   display: none;
   background: transparent;
   border: none;
-  color: #fff;
+  color: #1A1A1A;
   cursor: pointer;
 }
 
