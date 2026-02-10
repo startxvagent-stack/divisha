@@ -187,13 +187,6 @@ function HomePage() {
       description: "Helps businesses become discoverable within Large Language Models like ChatGPT and Gemini.",
       category: "AI Infrastructure · LLM Optimization",
       logo: "/llmsetu-logo.png"
-    },
-    { 
-      name: "PAAS KI DUKAAN", 
-      tagline: "Hyperlocal retail enablement platform", 
-      description: "Helps small neighborhood stores digitize operations and reach nearby customers online.",
-      category: "Hyperlocal Commerce · Retail",
-      image: "https://images.unsplash.com/photo-1705526828940-3e5e7f113e2c?w=400" 
     }
   ];
 
