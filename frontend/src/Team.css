@@ -1,0 +1,449 @@
+/* Team Page Styles */
+
+.team-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 73px;
+}
+
+/* Hero Section */
+.team-hero {
+  background: linear-gradient(135deg, #F0F9FF 0%, #FFFFFF 50%, #FFF4ED 100%);
+  padding: 5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(rgba(0, 119, 182, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 119, 182, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: 0;
+}
+
+.team-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.team-hero-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #1A1A1A 0%, #0077B6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.team-hero-subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #666;
+  line-height: 1.7;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Founder Section */
+.founder-section {
+  background: #FFFFFF;
+  padding: 6rem 2rem;
+}
+
+.founder-profile {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.founder-image-container {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.founder-image-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, rgba(0, 119, 182, 0.1), rgba(255, 107, 53, 0.1));
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0077B6;
+  margin-bottom: 2rem;
+  border: 2px solid rgba(0, 119, 182, 0.2);
+}
+
+.founder-social {
+  display: flex;
+  justify-content: center;
+}
+
+.linkedin-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: #0077B6;
+  color: #FFFFFF;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.linkedin-link:hover {
+  background: #005582;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 119, 182, 0.3);
+}
+
+.founder-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.founder-name {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 0.5rem;
+}
+
+.founder-title {
+  font-size: 1.5rem;
+  color: #FF6B35;
+  font-weight: 600;
+}
+
+.founder-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.founder-bio p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.founder-bio strong {
+  color: #1A1A1A;
+  font-weight: 600;
+}
+
+.belief-statement {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.05), rgba(0, 119, 182, 0.05));
+  padding: 1.5rem;
+  border-left: 4px solid #FF6B35;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+.founder-achievements {
+  background: #F8FAFC;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 119, 182, 0.1);
+}
+
+.founder-achievements h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 1.5rem;
+}
+
+.founder-achievements ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.founder-achievements li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.founder-achievements li svg {
+  color: #0077B6;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.founder-current {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: #333;
+  padding: 1.5rem;
+  background: rgba(0, 119, 182, 0.05);
+  border-radius: 12px;
+}
+
+@media (max-width: 968px) {
+  .founder-profile {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .founder-image-container {
+    position: relative;
+    top: 0;
+  }
+  
+  .founder-name {
+    font-size: 2.5rem;
+  }
+}
+
+/* Leadership Philosophy Section */
+.philosophy-section {
+  background: #F8FAFC;
+  padding: 6rem 2rem;
+}
+
+.philosophy-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.philosophy-intro {
+  font-size: 1.25rem;
+  color: #333;
+  margin-bottom: 3rem;
+  font-weight: 500;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.philosophy-card {
+  background: #FFFFFF;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 119, 182, 0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 119, 182, 0.12);
+  border-color: rgba(255, 107, 53, 0.3);
+}
+
+.philosophy-icon {
+  width: 48px;
+  height: 48px;
+  color: #FF6B35;
+  margin: 0 auto 1.5rem;
+}
+
+.philosophy-card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  line-height: 1.5;
+}
+
+.philosophy-closing {
+  font-size: 1.125rem;
+  color: #333;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Quote Section */
+.quote-section {
+  background: linear-gradient(135deg, #0077B6 0%, #005582 100%);
+  padding: 6rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.quote-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.4;
+}
+
+.quote-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-icon {
+  width: 64px;
+  height: 64px;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 0 auto 2rem;
+}
+
+.founder-quote {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.5;
+  color: #FFFFFF;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+
+.quote-attribution {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+/* Team Teaser Section */
+.team-teaser-section {
+  background: #FFFFFF;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.team-teaser-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.team-teaser-content p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.team-teaser-content strong {
+  color: #1A1A1A;
+  font-weight: 600;
+}
+
+.teaser-note {
+  font-size: 1rem;
+  color: #666;
+  font-style: italic;
+  margin: 2rem 0 2.5rem;
+}
+
+/* Culture Section */
+.culture-section {
+  background: #F8FAFC;
+  padding: 6rem 2rem;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto 3rem;
+}
+
+.culture-card {
+  background: #FFFFFF;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 119, 182, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.3s ease;
+}
+
+.culture-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.1);
+  border-color: rgba(255, 107, 53, 0.3);
+}
+
+.culture-icon {
+  width: 32px;
+  height: 32px;
+  color: #FF6B35;
+  flex-shrink: 0;
+}
+
+.culture-card p {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: #1A1A1A;
+  line-height: 1.5;
+}
+
+.culture-statement {
+  font-size: 1.25rem;
+  color: #333;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.culture-statement strong {
+  color: #FF6B35;
+  font-weight: 600;
+}
+
+/* CTA Section */
+.team-cta {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.05), rgba(0, 119, 182, 0.05));
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.team-cta-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 1rem;
+}
+
+.team-cta-subtitle {
+  font-size: 1.25rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  line-height: 1.7;
+}
+
+.team-cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
