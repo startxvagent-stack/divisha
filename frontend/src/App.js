@@ -48,25 +48,28 @@ function HomePage() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Fetch job openings
+  // Handle navigation with hash support
   useEffect(() => {
-    const fetchJobs = async () => {
-      try {
-        const response = await axios.get(`${API}/careers/openings`);
-        setJobOpenings(response.data);
-      } catch (error) {
-        console.error('Error fetching job openings:', error);
+    if (location.hash) {
+      const element = document.getElementById(location.hash.substring(1));
+      if (element) {
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }, 100);
       }
-    };
-    fetchJobs();
-  }, []);
+    }
+  }, [location]);
 
   const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setMobileMenuOpen(false);
+    if (location.pathname !== '/') {
+      navigate(`/#${sectionId}`);
+    } else {
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
     }
+    setMobileMenuOpen(false);
   };
 
   const handleContactSubmit = async (e) => {
