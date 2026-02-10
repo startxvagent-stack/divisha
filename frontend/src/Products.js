@@ -45,7 +45,7 @@ function Products() {
       ],
       website: "www.startxv.com",
       url: "https://www.startxv.com",
-      image: "https://images.unsplash.com/photo-1668649175276-fa4f96beb185?w=600"
+      logo: "/startxv-logo.png"
     },
     {
       id: "llmsetu",
