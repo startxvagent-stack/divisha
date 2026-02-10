@@ -179,7 +179,7 @@ function HomePage() {
       tagline: "Startup ecosystem & community platform", 
       description: "Supports founders through structured knowledge, ecosystem insights, and community access.",
       category: "Startup Ecosystem · Community",
-      image: "https://images.unsplash.com/photo-1668649175276-fa4f96beb185?w=400" 
+      logo: "/startxv-logo.png"
     },
     { 
       name: "LLM SETU", 
