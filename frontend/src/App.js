@@ -72,6 +72,19 @@ function HomePage() {
     setMobileMenuOpen(false);
   };
 
+  // Fetch job openings
+  useEffect(() => {
+    const fetchJobs = async () => {
+      try {
+        const response = await axios.get(`${API}/careers/openings`);
+        setJobOpenings(response.data);
+      } catch (error) {
+        console.error('Error fetching job openings:', error);
+      }
+    };
+    fetchJobs();
+  }, []);
+
   const handleContactSubmit = async (e) => {
     e.preventDefault();
     try {
