@@ -1121,6 +1121,12 @@ section {
   margin-bottom: 1rem;
 }
 
+.footer-logo-image {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
 .footer-logo .logo-icon {
   width: 36px;
   height: 36px;
