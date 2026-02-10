@@ -135,6 +135,36 @@ function Services() {
 
   return (
     <div className="services-page" data-testid="services-page">
+      {/* Header */}
+      <header className="site-header" data-testid="site-header">
+        <div className="header-container">
+          <div className="logo" data-testid="site-logo" onClick={() => navigate('/')}>
+            <div className="logo-icon">D</div>
+            <span className="logo-text">DIVISHA GROUP</span>
+          </div>
+          
+          <nav className={`main-nav ${mobileMenuOpen ? 'mobile-open' : ''}`} data-testid="main-navigation">
+            <a onClick={() => navigate('/')} data-testid="nav-home">Home</a>
+            <a onClick={() => navigate('/services')} className="active" data-testid="nav-services">Services</a>
+            <a onClick={() => navigate('/#products')} data-testid="nav-products">Products</a>
+            <a onClick={() => navigate('/#case-studies')} data-testid="nav-case-studies">Case Studies</a>
+            <a onClick={() => navigate('/#team')} data-testid="nav-team">Team</a>
+            <a onClick={() => navigate('/#careers')} data-testid="nav-careers">Careers</a>
+            <a onClick={() => navigate('/#blog')} data-testid="nav-blog">Blog</a>
+            <a onClick={() => navigate('/#contact')} data-testid="nav-contact">Contact</a>
+          </nav>
+          
+          <div className="header-actions">
+            <Button onClick={scrollToContact} className="cta-primary" data-testid="header-cta-project">Start a Project</Button>
+            <Button onClick={scrollToContact} variant="outline" className="cta-secondary" data-testid="header-cta-demo">Request Demo</Button>
+          </div>
+          
+          <button className="mobile-menu-toggle" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} data-testid="mobile-menu-toggle">
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
+        </div>
+      </header>
+
       {/* Hero Section */}
       <section className="services-hero" data-testid="services-hero">
         <div className="services-hero-content">
