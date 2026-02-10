@@ -279,7 +279,7 @@ function Products() {
           <div className="footer-grid">
             <div className="footer-col">
               <div className="footer-logo">
-                <div className="logo-icon">D</div>
+                <img src="/divisha-logo.png" alt="Divisha Group" className="footer-logo-image" />
                 <span>DIVISHA GROUP</span>
               </div>
               <p className="footer-tagline">Engineering Innovation.<br />Empowering Growth.</p>
