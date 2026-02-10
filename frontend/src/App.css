@@ -454,7 +454,7 @@ section {
 .value-icon {
   width: 64px;
   height: 64px;
-  color: #00B4D8;
+  color: #FF6B35;
   margin: 0 auto 1.5rem;
 }
 
@@ -462,17 +462,17 @@ section {
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 1rem;
-  color: #fff;
+  color: #1A1A1A;
 }
 
 .value-prop p {
-  color: #B4B4B4;
+  color: #666;
   line-height: 1.6;
 }
 
 /* Case Studies Section */
 .case-studies-section {
-  background: #0D0D0D;
+  background: #FFFFFF;
 }
 
 .case-studies-grid {
