@@ -2,10 +2,15 @@ import { useState } from "react";
 import "@/Services.css";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
-import { ArrowRight, Check, Building2, Code2, Palette, TrendingUp, Cloud, BarChart3, Headphones, CheckCircle2, Zap, Shield, Users, Target } from "lucide-react";
+import { ArrowRight, Check, Building2, Code2, Palette, TrendingUp, Cloud, BarChart3, Headphones, CheckCircle2, Zap, Shield, Users, Target, Menu, X } from "lucide-react";
 
 function Services() {
   const navigate = useNavigate();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const scrollToContact = () => {
+    navigate('/#contact');
+  };
 
   const services = [
     {
