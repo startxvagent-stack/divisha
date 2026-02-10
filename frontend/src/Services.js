@@ -175,10 +175,10 @@ function Services() {
             From enterprise systems to digital growth, Divisha Group delivers end-to-end technology and marketing services designed to solve real business problems and drive measurable outcomes.
           </p>
           <div className="services-hero-ctas">
-            <Button onClick={() => navigate('/#contact')} size="lg" className="cta-primary" data-testid="services-hero-cta-project">
+            <Button onClick={scrollToContact} size="lg" className="cta-primary" data-testid="services-hero-cta-project">
               Start a Project <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button onClick={() => navigate('/#contact')} size="lg" variant="outline" className="cta-secondary" data-testid="services-hero-cta-expert">
+            <Button onClick={scrollToContact} size="lg" variant="outline" className="cta-secondary" data-testid="services-hero-cta-expert">
               Talk to an Expert
             </Button>
           </div>
