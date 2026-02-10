@@ -342,7 +342,13 @@ function HomePage() {
           <div className="products-grid">
             {products.map((product, index) => (
               <div key={index} className="product-card" data-testid={`product-card-${index}`}>
-                <div className="product-image" style={{ backgroundImage: `url(${product.image})` }}></div>
+                {product.logo ? (
+                  <div className="product-logo-container">
+                    <img src={product.logo} alt={`${product.name} logo`} className="product-logo" />
+                  </div>
+                ) : (
+                  <div className="product-image" style={{ backgroundImage: `url(${product.image})` }}></div>
+                )}
                 <div className="product-content">
                   <span className="product-category">{product.category}</span>
                   <h3 className="product-name">{product.name}</h3>
