@@ -778,15 +778,16 @@ section {
 }
 
 .job-card {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(0, 180, 216, 0.1);
+  background: #F8FAFC;
+  border: 1px solid rgba(0, 119, 182, 0.15);
   border-radius: 16px;
   padding: 2rem;
   transition: border-color 0.3s ease;
 }
 
 .job-card:hover {
-  border-color: rgba(0, 180, 216, 0.3);
+  border-color: rgba(255, 107, 53, 0.4);
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.1);
 }
 
 .job-header {
