@@ -453,6 +453,11 @@ section {
   background: rgba(0, 119, 182, 0.1) !important;
 }
 
+.products-view-all {
+  text-align: center;
+  margin-top: 3rem;
+}
+
 /* Why Us Section */
 .why-us-section {
   background: #F8FAFC;
