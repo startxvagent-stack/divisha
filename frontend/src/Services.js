@@ -291,10 +291,10 @@ function Services() {
             Whether you need an ERP system, a new product, or measurable digital growth — Divisha Group is ready to deliver.
           </p>
           <div className="services-cta-buttons">
-            <Button onClick={() => navigate('/#contact')} size="lg" className="cta-primary" data-testid="services-cta-project">
+            <Button onClick={scrollToContact} size="lg" className="cta-primary" data-testid="services-cta-project">
               Start a Project <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button onClick={() => navigate('/#contact')} size="lg" variant="outline" className="cta-secondary" data-testid="services-cta-consult">
+            <Button onClick={scrollToContact} size="lg" variant="outline" className="cta-secondary" data-testid="services-cta-consult">
               Request a Consultation
             </Button>
           </div>
