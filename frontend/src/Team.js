@@ -234,7 +234,7 @@ function Team() {
           <div className="footer-grid">
             <div className="footer-col">
               <div className="footer-logo">
-                <div className="logo-icon">D</div>
+                <img src="/divisha-logo.png" alt="Divisha Group" className="footer-logo-image" />
                 <span>DIVISHA GROUP</span>
               </div>
               <p className="footer-tagline">Led with intent.<br />Built with accountability.</p>
