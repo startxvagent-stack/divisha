@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import "@/App.css";
 import axios from "axios";
+import { BrowserRouter, Routes, Route, useNavigate, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,11 +9,14 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { toast, Toaster } from "sonner";
 import { Menu, X, ChevronRight, Play, ArrowRight, ExternalLink, Linkedin, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Youtube, CheckCircle2, Star, Award, Users, TrendingUp, Shield, Zap, Code, Cloud, Palette, BarChart, Headphones, Briefcase, GraduationCap, Heart, Coffee } from "lucide-react";
+import Services from "@/Services";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
-function App() {
+function HomePage() {
+  const navigate = useNavigate();
+  const location = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const [contactForm, setContactForm] = useState({ name: "", company: "", email: "", phone: "", project_type: "", budget_range: "", message: "" });
