@@ -256,7 +256,7 @@ function HomePage() {
             <a onClick={() => navigate('/services')} className={location.pathname === '/services' ? 'active' : ''} data-testid="nav-services">Services</a>
             <a onClick={() => { navigate('/'); scrollToSection('products'); }} className={activeSection === 'products' && location.pathname === '/' ? 'active' : ''} data-testid="nav-products">Products</a>
             <a onClick={() => { navigate('/'); scrollToSection('case-studies'); }} className={activeSection === 'case-studies' && location.pathname === '/' ? 'active' : ''} data-testid="nav-case-studies">Case Studies</a>
-            <a onClick={() => { navigate('/'); scrollToSection('team'); }} className={activeSection === 'team' && location.pathname === '/' ? 'active' : ''} data-testid="nav-team">Team</a>
+            <a onClick={() => navigate('/team')} className={location.pathname === '/team' ? 'active' : ''} data-testid="nav-team">Team</a>
             <a onClick={() => { navigate('/'); scrollToSection('careers'); }} className={activeSection === 'careers' && location.pathname === '/' ? 'active' : ''} data-testid="nav-careers">Careers</a>
             <a onClick={() => { navigate('/'); scrollToSection('blog'); }} className={activeSection === 'blog' && location.pathname === '/' ? 'active' : ''} data-testid="nav-blog">Blog</a>
             <a onClick={() => { navigate('/'); scrollToSection('contact'); }} className={activeSection === 'contact' && location.pathname === '/' ? 'active' : ''} data-testid="nav-contact">Contact</a>
