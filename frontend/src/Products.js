@@ -28,7 +28,7 @@ function Products() {
       ],
       website: "www.grocup.com",
       url: "https://www.grocup.com",
-      image: "https://images.unsplash.com/photo-1649171170544-1d7cf714bc82?w=600"
+      logo: "/grocup-logo.png"
     },
     {
       id: "startxv",
