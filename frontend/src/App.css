@@ -573,8 +573,8 @@ section {
 
 .team-card {
   text-align: center;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(0, 180, 216, 0.1);
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 119, 182, 0.15);
   border-radius: 16px;
   padding: 2rem;
   transition: transform 0.3s ease, border-color 0.3s ease;
@@ -582,7 +582,8 @@ section {
 
 .team-card:hover {
   transform: translateY(-8px);
-  border-color: rgba(0, 180, 216, 0.3);
+  border-color: rgba(255, 107, 53, 0.4);
+  box-shadow: 0 12px 40px rgba(255, 107, 53, 0.1);
 }
 
 .team-image {
@@ -592,41 +593,41 @@ section {
   background-size: cover;
   background-position: center;
   margin: 0 auto 1.5rem;
-  border: 3px solid rgba(0, 180, 216, 0.3);
+  border: 3px solid rgba(255, 107, 53, 0.3);
 }
 
 .team-name {
   font-size: 1.25rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
-  color: #fff;
+  color: #1A1A1A;
 }
 
 .team-role {
-  color: #00B4D8;
+  color: #0077B6;
   font-size: 0.9375rem;
   font-weight: 500;
   margin-bottom: 1rem;
 }
 
 .team-bio {
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.875rem;
   margin-bottom: 1.5rem;
   line-height: 1.5;
 }
 
 .team-linkedin {
-  color: #00B4D8 !important;
+  color: #0077B6 !important;
 }
 
 .team-linkedin:hover {
-  background: rgba(0, 180, 216, 0.1) !important;
+  background: rgba(0, 119, 182, 0.1) !important;
 }
 
 /* Testimonials Section */
 .testimonials-section {
-  background: #0D0D0D;
+  background: #FFFFFF;
 }
 
 .testimonials-grid {
