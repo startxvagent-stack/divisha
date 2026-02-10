@@ -957,18 +957,18 @@ section {
 }
 
 .newsletter-form button {
-  background: #00B4D8 !important;
+  background: linear-gradient(135deg, #FF6B35, #FF8C42) !important;
   color: #fff !important;
   flex-shrink: 0;
 }
 
 .newsletter-form button:hover {
-  background: #0077B6 !important;
+  background: linear-gradient(135deg, #FF5722, #FF6B35) !important;
 }
 
 /* FAQ Section */
 .faq-section {
-  background: #0D0D0D;
+  background: #FFFFFF;
 }
 
 .faq-accordion {
