@@ -52,6 +52,12 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
 }
 
+.logo-image {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
 .logo-icon {
   width: 40px;
   height: 40px;
