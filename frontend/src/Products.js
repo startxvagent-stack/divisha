@@ -185,8 +185,16 @@ function Products() {
           {products.map((product, index) => (
             <div key={product.id} className={`product-detail ${index % 2 === 0 ? 'even' : 'odd'}`} data-testid={`product-${product.id}`}>
               <div className="product-visual">
-                <div className="product-image" style={{ backgroundImage: `url(${product.image})` }}></div>
-                <div className="product-icon-badge">{product.icon}</div>
+                {product.logo ? (
+                  <div className="product-logo-wrapper">
+                    <img src={product.logo} alt={`${product.name} logo`} className="product-detail-logo" />
+                  </div>
+                ) : (
+                  <>
+                    <div className="product-image" style={{ backgroundImage: `url(${product.image})` }}></div>
+                    <div className="product-icon-badge">{product.icon}</div>
+                  </>
+                )}
               </div>
               <div className="product-content">
                 <span className="product-category">{product.category}</span>
