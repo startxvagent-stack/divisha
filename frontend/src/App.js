@@ -172,7 +172,7 @@ function HomePage() {
       tagline: "Quick-commerce grocery marketplace", 
       description: "Enables supermarkets to sell online efficiently while managing inventory, pricing, and last-mile delivery.",
       category: "Quick Commerce · Grocery · Retail Tech",
-      image: "https://images.unsplash.com/photo-1649171170544-1d7cf714bc82?w=400" 
+      logo: "/grocup-logo.png"
     },
     { 
       name: "START XV", 
