@@ -1075,6 +1075,7 @@ section {
   width: 36px;
   height: 36px;
   font-size: 1.125rem;
+  background: linear-gradient(135deg, #FF6B35, #FF8C42);
 }
 
 .footer-logo span {
