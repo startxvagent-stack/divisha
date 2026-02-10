@@ -413,6 +413,16 @@ section {
   padding: 2rem;
 }
 
+.product-category {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: #0077B6;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.75rem;
+}
+
 .product-name {
   font-size: 1.5rem;
   font-weight: 700;
@@ -422,8 +432,16 @@ section {
 
 .product-tagline {
   color: #666;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
   line-height: 1.5;
+  font-weight: 500;
+}
+
+.product-description {
+  color: #666;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
 }
 
 .product-cta {
