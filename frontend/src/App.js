@@ -167,10 +167,34 @@ function HomePage() {
   ];
 
   const products = [
-    { name: "GROCUP", tagline: "Quick-commerce grocery marketplace", image: "https://images.unsplash.com/photo-1649171170544-1d7cf714bc82?w=400" },
-    { name: "START XV", tagline: "Startup ecosystem & community platform", image: "https://images.unsplash.com/photo-1668649175276-fa4f96beb185?w=400" },
-    { name: "BUILD XV", tagline: "B2B construction chemical marketplace", image: "https://images.unsplash.com/photo-1639641680436-feaa41ba06fc?w=400" },
-    { name: "PAAS KI DUKAAN", tagline: "Hyperlocal retail enablement platform", image: "https://images.unsplash.com/photo-1705526828940-3e5e7f113e2c?w=400" }
+    { 
+      name: "GROCUP", 
+      tagline: "Quick-commerce grocery marketplace", 
+      description: "Enables supermarkets to sell online efficiently while managing inventory, pricing, and last-mile delivery.",
+      category: "Quick Commerce · Grocery · Retail Tech",
+      image: "https://images.unsplash.com/photo-1649171170544-1d7cf714bc82?w=400" 
+    },
+    { 
+      name: "START XV", 
+      tagline: "Startup ecosystem & community platform", 
+      description: "Supports founders through structured knowledge, ecosystem insights, and community access.",
+      category: "Startup Ecosystem · Community",
+      image: "https://images.unsplash.com/photo-1668649175276-fa4f96beb185?w=400" 
+    },
+    { 
+      name: "LLM SETU", 
+      tagline: "AI-first business discovery platform", 
+      description: "Helps businesses become discoverable within Large Language Models like ChatGPT and Gemini.",
+      category: "AI Infrastructure · LLM Optimization",
+      image: "https://images.unsplash.com/photo-1639641680436-feaa41ba06fc?w=400" 
+    },
+    { 
+      name: "PAAS KI DUKAAN", 
+      tagline: "Hyperlocal retail enablement platform", 
+      description: "Helps small neighborhood stores digitize operations and reach nearby customers online.",
+      category: "Hyperlocal Commerce · Retail",
+      image: "https://images.unsplash.com/photo-1705526828940-3e5e7f113e2c?w=400" 
+    }
   ];
 
   const caseStudies = [
