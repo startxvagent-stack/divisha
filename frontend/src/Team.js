@@ -75,8 +75,8 @@ function Team() {
         <div className="section-container">
           <div className="founder-profile">
             <div className="founder-image-container">
-              <div className="founder-image-placeholder">
-                <Users className="w-24 h-24" />
+              <div className="founder-image-photo">
+                <img src="/founder-photo.jpg" alt="Himanshu Jain - Founder & CEO" />
               </div>
               <div className="founder-social">
                 <a href="https://www.linkedin.com/in/himanshujain2907" target="_blank" rel="noopener noreferrer" className="linkedin-link" data-testid="founder-linkedin">
