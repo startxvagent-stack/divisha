@@ -834,19 +834,19 @@ section {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.9375rem;
   margin-bottom: 0.5rem;
 }
 
 .job-requirements li svg {
-  color: #00B4D8;
+  color: #0077B6;
   flex-shrink: 0;
 }
 
 .career-modal {
-  background: #111827 !important;
-  border: 1px solid rgba(0, 180, 216, 0.2) !important;
+  background: #FFFFFF !important;
+  border: 1px solid rgba(0, 119, 182, 0.2) !important;
 }
 
 .career-form {
