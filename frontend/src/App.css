@@ -801,27 +801,27 @@ section {
 .job-title {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #fff;
+  color: #1A1A1A;
   margin-bottom: 0.5rem;
 }
 
 .job-meta {
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.9375rem;
 }
 
 .job-apply-btn {
-  background: #00B4D8 !important;
+  background: linear-gradient(135deg, #FF6B35, #FF8C42) !important;
   color: #fff !important;
   flex-shrink: 0;
 }
 
 .job-apply-btn:hover {
-  background: #0077B6 !important;
+  background: linear-gradient(135deg, #FF5722, #FF6B35) !important;
 }
 
 .job-description {
-  color: #B4B4B4;
+  color: #666;
   line-height: 1.6;
   margin-bottom: 1rem;
 }
