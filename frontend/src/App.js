@@ -722,6 +722,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/services" element={<Services />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/team" element={<Team />} />
       </Routes>
     </BrowserRouter>
   );
