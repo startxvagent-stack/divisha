@@ -1,0 +1,351 @@
+/* Services Page Styles */
+
+.services-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+/* Hero Section */
+.services-hero {
+  background: linear-gradient(135deg, #F0F9FF 0%, #FFFFFF 50%, #FFF4ED 100%);
+  padding: 6rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    linear-gradient(rgba(0, 119, 182, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 119, 182, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: 0;
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.services-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #1A1A1A 0%, #0077B6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.services-hero-subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.services-hero-ctas {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Overview Section */
+.services-overview {
+  background: #FFFFFF;
+  padding: 6rem 2rem;
+}
+
+.overview-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.overview-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.overview-text strong {
+  color: #1A1A1A;
+  font-weight: 600;
+}
+
+/* Detailed Services Section */
+.services-detailed {
+  background: #F8FAFC;
+  padding: 4rem 2rem;
+}
+
+.service-detail {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto 5rem;
+  padding: 3rem;
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 119, 182, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-detail:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 119, 182, 0.1);
+}
+
+.service-detail.even {
+  border-left: 4px solid #FF6B35;
+}
+
+.service-detail.odd {
+  border-left: 4px solid #0077B6;
+}
+
+.service-detail-icon {
+  color: #FF6B35;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 0.5rem;
+}
+
+.service-detail.odd .service-detail-icon {
+  color: #0077B6;
+}
+
+.service-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.service-detail-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 0.5rem;
+}
+
+.service-detail-intro {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #333;
+  font-weight: 500;
+}
+
+.service-detail-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #666;
+}
+
+.service-detail-deliverables {
+  margin-top: 1rem;
+}
+
+.service-detail-deliverables h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 1rem;
+}
+
+.service-detail-deliverables ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.service-detail-deliverables li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.service-detail-deliverables li svg {
+  color: #0077B6;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.service-detail-meta {
+  background: rgba(0, 119, 182, 0.05);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.service-detail-meta strong {
+  color: #0077B6;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .service-detail {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+    margin-bottom: 3rem;
+  }
+  
+  .service-detail-icon {
+    justify-content: flex-start;
+  }
+  
+  .service-detail-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Industries Section */
+.services-industries {
+  background: #FFFFFF;
+  padding: 6rem 2rem;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.industry-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #F8FAFC;
+  border: 1px solid rgba(0, 119, 182, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.industry-card:hover {
+  background: #FFFFFF;
+  border-color: rgba(255, 107, 53, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.1);
+}
+
+.industry-icon {
+  width: 24px;
+  height: 24px;
+  color: #FF6B35;
+  flex-shrink: 0;
+}
+
+/* Engagement Models Section */
+.services-engagement {
+  background: #F8FAFC;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.engagement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+}
+
+.engagement-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 119, 182, 0.15);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.engagement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 119, 182, 0.12);
+  border-color: rgba(255, 107, 53, 0.3);
+}
+
+.engagement-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(0, 119, 182, 0.1));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  color: #FF6B35;
+}
+
+.engagement-card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  line-height: 1.5;
+}
+
+.engagement-note {
+  font-size: 1.0625rem;
+  color: #666;
+  font-style: italic;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* CTA Section */
+.services-cta {
+  background: linear-gradient(135deg, rgba(0, 119, 182, 0.05), rgba(255, 107, 53, 0.05));
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.services-cta-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 1rem;
+}
+
+.services-cta-subtitle {
+  font-size: 1.25rem;
+  color: #666;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  line-height: 1.7;
+}
+
+.services-cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
