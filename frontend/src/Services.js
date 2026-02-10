@@ -300,6 +300,53 @@ function Services() {
           </div>
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="site-footer" data-testid="site-footer">
+        <div className="footer-container">
+          <div className="footer-grid">
+            <div className="footer-col">
+              <div className="footer-logo">
+                <div className="logo-icon">D</div>
+                <span>DIVISHA GROUP</span>
+              </div>
+              <p className="footer-tagline">Engineering Innovation.<br />Empowering Growth.</p>
+              <div className="footer-social">
+                <a href="#" data-testid="social-linkedin"><Linkedin className="w-5 h-5" /></a>
+                <a href="#" data-testid="social-twitter"><Twitter className="w-5 h-5" /></a>
+                <a href="#" data-testid="social-facebook"><Facebook className="w-5 h-5" /></a>
+                <a href="#" data-testid="social-instagram"><Instagram className="w-5 h-5" /></a>
+              </div>
+            </div>
+            <div className="footer-col">
+              <h4>Services</h4>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/services'); }}>ERP Implementation</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/services'); }}>Software Development</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/services'); }}>UI/UX Design</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/services'); }}>Cloud & Infrastructure</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/services'); }}>Digital Marketing</a>
+            </div>
+            <div className="footer-col">
+              <h4>Company</h4>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/'); }}>About Us</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/#case-studies'); }}>Case Studies</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/#team'); }}>Team</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/#careers'); }}>Careers</a>
+              <a href="#" onClick={(e) => { e.preventDefault(); navigate('/#blog'); }}>Blog</a>
+            </div>
+            <div className="footer-col">
+              <h4>Legal</h4>
+              <a href="#" data-testid="footer-privacy">Privacy Policy</a>
+              <a href="#" data-testid="footer-terms">Terms of Service</a>
+              <a href="#" data-testid="footer-cookies">Cookie Policy</a>
+              <a href="#" data-testid="footer-accessibility">Accessibility</a>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p>&copy; 2025 Divisha Group. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
