@@ -894,8 +894,8 @@ section {
 
 .blog-category {
   display: inline-block;
-  background: rgba(0, 180, 216, 0.2);
-  color: #00B4D8;
+  background: rgba(0, 119, 182, 0.1);
+  color: #0077B6;
   padding: 0.25rem 0.75rem;
   border-radius: 20px;
   font-size: 0.75rem;
@@ -907,27 +907,27 @@ section {
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 1rem;
-  color: #fff;
+  color: #1A1A1A;
 }
 
 .blog-excerpt {
-  color: #B4B4B4;
+  color: #666;
   line-height: 1.6;
   margin-bottom: 1.5rem;
 }
 
 .blog-cta {
-  color: #00B4D8 !important;
+  color: #FF6B35 !important;
   padding: 0 !important;
 }
 
 .blog-cta:hover {
-  color: #fff !important;
+  color: #0077B6 !important;
 }
 
 .newsletter-box {
-  background: rgba(0, 180, 216, 0.05);
-  border: 1px solid rgba(0, 180, 216, 0.2);
+  background: linear-gradient(135deg, rgba(0, 119, 182, 0.05), rgba(255, 107, 53, 0.05));
+  border: 1px solid rgba(0, 119, 182, 0.2);
   border-radius: 16px;
   padding: 3rem;
   text-align: center;
@@ -937,11 +937,11 @@ section {
   font-size: 1.75rem;
   font-weight: 600;
   margin-bottom: 0.75rem;
-  color: #fff;
+  color: #1A1A1A;
 }
 
 .newsletter-box p {
-  color: #B4B4B4;
+  color: #666;
   margin-bottom: 2rem;
 }
 
