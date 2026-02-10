@@ -139,7 +139,7 @@ function Services() {
       <header className="site-header" data-testid="site-header">
         <div className="header-container">
           <div className="logo" data-testid="site-logo" onClick={() => navigate('/')}>
-            <div className="logo-icon">D</div>
+            <img src="/divisha-logo.png" alt="Divisha Group" className="logo-image" />
             <span className="logo-text">DIVISHA GROUP</span>
           </div>
           
