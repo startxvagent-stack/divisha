@@ -638,9 +638,9 @@ section {
 }
 
 .testimonial-card {
-  background: rgba(255, 255, 255, 0.02);
+  background: #F8FAFC;
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(0, 180, 216, 0.1);
+  border: 1px solid rgba(0, 119, 182, 0.15);
   border-radius: 16px;
   padding: 2rem;
 }
@@ -654,11 +654,11 @@ section {
 .star-icon {
   width: 18px;
   height: 18px;
-  color: #C5A858;
+  color: #FF6B35;
 }
 
 .testimonial-quote {
-  color: #E5E5E5;
+  color: #1A1A1A;
   font-size: 1.0625rem;
   line-height: 1.7;
   margin-bottom: 1.5rem;
@@ -672,23 +672,23 @@ section {
 }
 
 .testimonial-author strong {
-  color: #fff;
+  color: #1A1A1A;
   font-weight: 600;
 }
 
 .testimonial-author span {
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.875rem;
 }
 
 .client-logos {
   text-align: center;
   padding-top: 2rem;
-  border-top: 1px solid rgba(0, 180, 216, 0.1);
+  border-top: 1px solid rgba(0, 119, 182, 0.1);
 }
 
 .logos-title {
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.875rem;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -704,20 +704,21 @@ section {
 }
 
 .client-logo {
-  color: #666;
+  color: #999;
   font-size: 1.125rem;
   font-weight: 600;
-  opacity: 0.6;
+  opacity: 0.7;
   transition: opacity 0.3s ease;
 }
 
 .client-logo:hover {
   opacity: 1;
+  color: #0077B6;
 }
 
 /* Partners Section */
 .partners-section {
-  background: #111827;
+  background: #F8FAFC;
   padding: 4rem 2rem;
 }
 
