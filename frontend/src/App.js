@@ -227,7 +227,7 @@ function HomePage() {
       {/* Header */}
       <header className="site-header" data-testid="site-header">
         <div className="header-container">
-          <div className="logo" data-testid="site-logo" onClick={() => scrollToSection('home')}>
+          <div className="logo" data-testid="site-logo" onClick={() => navigate('/')}>
             <div className="logo-icon">D</div>
             <span className="logo-text">DIVISHA GROUP</span>
           </div>
