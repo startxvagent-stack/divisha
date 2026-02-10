@@ -63,23 +63,6 @@ function Products() {
       website: "www.llmsetu.com",
       url: "https://www.llmsetu.com",
       logo: "/llmsetu-logo.png"
-    },
-    {
-      id: "paaskidukaan",
-      name: "PAAS KI DUKAAN",
-      category: "Hyperlocal Commerce · Retail Enablement",
-      icon: <Store className="w-12 h-12" />,
-      description: "PAAS KI DUKAAN is a hyperlocal retail platform that helps small neighborhood stores digitize their operations and reach nearby customers online.",
-      secondaryDescription: "It empowers local retailers with digital tools without disrupting their existing workflows.",
-      highlights: [
-        "Digital storefront for local shops",
-        "Hyperlocal discovery & ordering",
-        "Retailer-friendly technology",
-        "Community-driven commerce"
-      ],
-      website: "www.paaskidukaan.in",
-      url: "https://www.paaskidukaan.in",
-      image: "https://images.unsplash.com/photo-1705526828940-3e5e7f113e2c?w=600"
     }
   ];
 
