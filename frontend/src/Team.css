@@ -75,6 +75,22 @@
   height: fit-content;
 }
 
+.founder-image-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #F8FAFC;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  border: 2px solid rgba(0, 119, 182, 0.2);
+}
+
+.founder-image-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .founder-image-placeholder {
   width: 100%;
   aspect-ratio: 1;
