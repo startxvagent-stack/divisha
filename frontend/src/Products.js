@@ -62,7 +62,7 @@ function Products() {
       ],
       website: "www.llmsetu.com",
       url: "https://www.llmsetu.com",
-      image: "https://images.unsplash.com/photo-1639641680436-feaa41ba06fc?w=600"
+      logo: "/llmsetu-logo.png"
     },
     {
       id: "paaskidukaan",
