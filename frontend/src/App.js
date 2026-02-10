@@ -244,8 +244,8 @@ function HomePage() {
           </nav>
           
           <div className="header-actions">
-            <Button onClick={() => scrollToSection('contact')} className="cta-primary" data-testid="header-cta-project">Start a Project</Button>
-            <Button onClick={() => scrollToSection('contact')} variant="outline" className="cta-secondary" data-testid="header-cta-demo">Request Demo</Button>
+            <Button onClick={() => { navigate('/'); setTimeout(() => scrollToSection('contact'), 100); }} className="cta-primary" data-testid="header-cta-project">Start a Project</Button>
+            <Button onClick={() => { navigate('/'); setTimeout(() => scrollToSection('contact'), 100); }} variant="outline" className="cta-secondary" data-testid="header-cta-demo">Request Demo</Button>
           </div>
           
           <button className="mobile-menu-toggle" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} data-testid="mobile-menu-toggle">
