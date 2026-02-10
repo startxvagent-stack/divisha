@@ -11,6 +11,7 @@ import { toast, Toaster } from "sonner";
 import { Menu, X, ChevronRight, Play, ArrowRight, ExternalLink, Linkedin, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Youtube, CheckCircle2, Star, Award, Users, TrendingUp, Shield, Zap, Code, Cloud, Palette, BarChart, Headphones, Briefcase, GraduationCap, Heart, Coffee } from "lucide-react";
 import Services from "@/Services";
 import Products from "@/Products";
+import Team from "@/Team";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
