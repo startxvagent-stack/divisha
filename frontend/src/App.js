@@ -186,7 +186,7 @@ function HomePage() {
       tagline: "AI-first business discovery platform", 
       description: "Helps businesses become discoverable within Large Language Models like ChatGPT and Gemini.",
       category: "AI Infrastructure · LLM Optimization",
-      image: "https://images.unsplash.com/photo-1639641680436-feaa41ba06fc?w=400" 
+      logo: "/llmsetu-logo.png"
     },
     { 
       name: "PAAS KI DUKAAN", 
