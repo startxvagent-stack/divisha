@@ -348,28 +348,28 @@ section {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: #B4B4B4;
+  color: #666;
   font-size: 0.9375rem;
   margin-bottom: 0.75rem;
 }
 
 .service-benefits li svg {
-  color: #00B4D8;
+  color: #0077B6;
   flex-shrink: 0;
 }
 
 .service-cta {
-  color: #00B4D8 !important;
+  color: #FF6B35 !important;
   padding: 0 !important;
 }
 
 .service-cta:hover {
-  color: #fff !important;
+  color: #0077B6 !important;
 }
 
 /* Products Section */
 .products-section {
-  background: #0D0D0D;
+  background: #FFFFFF;
 }
 
 .products-grid {
